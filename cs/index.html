@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="cs" data-base="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tumbleweed Junction – mapa městečka, které nikdy nebylo</title>
+  <meta name="description" content="Tisknutelná mapa smyšleného městečka na Divokém západě, které roste verzi od verze. PDF zdarma, CC BY 4.0.">
+  <link rel="icon" href="../mascot.svg" type="image/svg+xml">
+  <link rel="preload" href="../fonts/rye-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="alternate" type="application/rss+xml" title="Tumbleweed Junction – nové verze" href="../feed.xml">
+</head>
+<body>
+  <div class="horizon">
+    <p class="lang"><a href="../" hreflang="en" lang="en">English</a></p>
+    <img class="tumbleweed" src="../mascot.svg" alt="">
+  </div>
+
+  <header>
+    <p class="wanted">Hledá se: milovník map</p>
+    <h1>Tumbleweed Junction</h1>
+    <p class="tagline">Městečko, které nikdy nebylo – zmapované, jako by bylo.</p>
+    <ul class="signpost">
+      <li>Obyvatel: 0</li>
+      <li>Založeno 2026</li>
+      <li>Nadmořská výška: volitelná</li>
+    </ul>
+  </header>
+
+  <main>
+    <section class="hero">
+      <a class="picture" href="#"><img id="hero-image" alt="Nejnovější mapa Tumbleweed Junction" width="1819" height="1286"></a>
+      <a class="button" id="download" href="#">Stáhnout mapu</a>
+      <p class="fine">Vektorové PDF, A3 na šířku – ostré v tisku až do velikosti plakátu A2. Šiřte volně.<br><a href="print.html">Jak mapu vytisknout</a> · <a href="../feed.xml">Nové verze přes RSS</a></p>
+    </section>
+
+    <h2>Vítej, cizinče</h2>
+    <div class="columns">
+      <div class="card">
+        <h3>Počet obyvatel: nula</h3>
+        <p>Každá ulice, saloon, důlní šachta i kaktus na téhle mapě jsou smyšlené – stejně
+        jako data, ze kterých je nakreslená. Přesto je kreslená s péčí skutečné mapy
+        a s každou verzí působí o kousek živěji.</p>
+      </div>
+      <div class="card">
+        <h3>Městečko, které roste</h3>
+        <p>Nejdřív přijela železnice, pak dálnice, letiště a kosmodrom v poušti. Každá
+        verze přidá kus světa a jeden kartografický trik. Staré verze zůstávají na časové
+        ose níže, přesně takové, jaké byly.</p>
+      </div>
+      <div class="card">
+        <h3>Jak vlastně vznikla?</h3>
+        <p>Dobrá otázka. V kreslicím nástroji, který si teprve sedlá koně. Dozvíte se
+        o něm v den, kdy přijede do města – do té doby mluví mapa sama za sebe.</p>
+      </div>
+    </div>
+
+    <h2>Kdo sem zavítá?</h2>
+    <p class="lead">Krátce: každý, kdo má slabost pro mapy. Trochu delší odpověď níže.</p>
+    <div class="columns">
+      <div class="card notice">
+        <span class="stamp">Pro všechny</span>
+        <h3>Nejen pro mapaře</h3>
+        <p>Nemusíte vědět, co je bod, cesta nebo tag. Vítáni jsou učitelé, děti s lupou,
+        hráči deskovek, sběratelé plakátů i všichni, kdo se rádi ztrácejí na papíře.
+        Lidé z OpenStreetMap najdou pár interních vtipů, ostatní prostě dostanou hezkou
+        mapu.</p>
+      </div>
+      <div class="card notice">
+        <span class="stamp">Žádný souboj</span>
+        <h3>Velkým firmám nekonkuruje</h3>
+        <p>Tohle není vyzyvatel QGISu ani jiného seriózního GIS. QGIS je šerifova
+        kancelář – každý nástroj, každý formulář, každé razítko, a smekáme před ním
+        klobouk. Tumbleweed Junction je pohlednice, kterou pošlete domů z hranice: pro
+        radost, pro tisk a pro úsměv.</p>
+      </div>
+      <div class="card notice">
+        <span class="stamp">Domácí řád</span>
+        <h3>Kolty zůstávají u dveří</h3>
+        <p>Mapaři to myslí vážně – s tagy, s čarami, s jediným správným způsobem, jak
+        zakreslit pěšinu – a občas to v saloonu OSM jiskří jako v sobotu večer na Divokém
+        západě. Tady nikdo vyhrát nemusí: městečko je smyšlené, takže každá hádka skončí
+        sarsaparillou na účet podniku.</p>
+      </div>
+    </div>
+
+    <h2>Mějte oči na stopkách</h2>
+    <div class="columns">
+      <div class="card">
+        <h3>Mrknutí všude kolem</h3>
+        <p>Názvy na mapě odkazují na staré westerny, internetové legendy a hantýrku
+        mapařů. Žádné citace ani vypůjčené postavy – jen mrknutí. Kolik jich najdete?</p>
+      </div>
+      <div class="card">
+        <h3>Zlatá nugeta v každé verzi</h3>
+        <p>Od verze 0.2 skrývá každá mapa zlatou nugetu, pokaždé jinde. Některé uvidíte
+        hned, na jiné bude potřeba jiný program, bystré oko nebo duše mapaře.</p>
+      </div>
+    </div>
+
+    <h2>Po trati</h2>
+    <p class="lead">Každá stanice na téhle trati je jedna verze městečka.</p>
+    <ol class="timeline" id="timeline"></ol>
+
+    <h2>Ozvěte se</h2>
+    <p class="say">Navrhněte ulici, vtip nebo nový kout světa, nebo nám napište o chybě:
+    <a href="https://github.com/trendspotter/Tumbleweed-Junction/issues">GitHub Issues</a>.
+    Zdvořilí cizinci dostanou nejlepší stůl v saloonu.</p>
+  </main>
+
+  <footer>
+    <p class="brand">Tumbleweed Junction</p>
+    <p>Mapa a texty: trendspotter · licence
+    <a href="https://creativecommons.org/licenses/by/4.0/deed.cs">CC BY 4.0</a>
+    (šiřte a upravujte, uveďte „Tumbleweed Junction“).</p>
+    <p>Smyšlené místo, smyšlená data. Podobnost s westerny je mrknutí, ne kopie.</p>
+    <p>Žádné cookies, žádné sledování, písma přímo z tohoto webu. Při tvorbě mapy nebyl zraněn žádný kaktus.</p>
+  </footer>
+  <script src="../versions.js"></script>
+  <script src="../site.js"></script>
+</body>
+</html>

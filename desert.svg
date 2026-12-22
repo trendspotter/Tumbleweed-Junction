@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6c77a"/>
+      <stop offset="0.55" stop-color="#f3a35c"/>
+      <stop offset="1" stop-color="#e98a4a"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff3c4"/>
+      <stop offset="0.6" stop-color="#ffd98a"/>
+      <stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#sky)"/>
+  <circle cx="930" cy="120" r="90" fill="url(#sun)"/>
+  <circle cx="930" cy="120" r="44" fill="#fff0c0"/>
+  <!-- Far mesas. -->
+  <path d="M0 160 L70 160 L90 118 L190 118 L205 160 L420 160 L440 132 L520 132 L540 160 L760 160 L775 104 L900 104 L918 160 L1200 160 L1200 220 L0 220 Z" fill="#c9774a" opacity="0.75"/>
+  <!-- Near ground and buttes. -->
+  <path d="M0 182 L250 182 L262 150 L330 150 L345 182 L640 182 C700 176 760 186 820 180 L1050 180 L1062 140 L1110 140 L1122 180 L1200 180 L1200 220 L0 220 Z" fill="#8f4f2c"/>
+  <!-- Saguaros. -->
+  <g fill="#5a3320">
+    <path d="M140 182 v-46 a7 7 0 0 1 14 0 v46 Z M140 162 h-10 a5 5 0 0 1 -5 -5 v-14 a4 4 0 0 1 8 0 v10 h7 Z M154 156 h9 v-12 a4 4 0 0 1 8 0 v16 a5 5 0 0 1 -5 5 h-12 Z"/>
+    <path d="M700 181 v-30 a5 5 0 0 1 10 0 v30 Z M700 168 h-7 a4 4 0 0 1 -4 -4 v-9 a3 3 0 0 1 6 0 v6 h5 Z"/>
+    <path d="M1000 180 v-38 a6 6 0 0 1 12 0 v38 Z M1012 160 h8 v-10 a3.5 3.5 0 0 1 7 0 v13 a4 4 0 0 1 -4 4 h-11 Z"/>
+  </g>
+  <!-- Telegraph line along the railway. -->
+  <g stroke="#4a2a18" stroke-width="2" fill="none">
+    <path d="M380 182 v-40 M372 148 h16 M560 182 v-40 M552 148 h16"/>
+    <path d="M380 148 C440 160 500 160 560 148" stroke-width="1"/>
+  </g>
+</svg>

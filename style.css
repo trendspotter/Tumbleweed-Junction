@@ -1,0 +1,439 @@
+/* Tumbleweed Junction – a frontier gazette: sunset horizon, paper notices pinned to
+   a board, a railway timeline. Fonts are served from this site (fonts/FONTS.txt);
+   no frameworks, no requests to other sites. */
+
+@font-face {
+  font-family: "Rye";
+  src: url("fonts/rye-latin.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Rye";
+  src: url("fonts/rye-latin-ext.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  font-weight: 500;
+  src: url("fonts/zilla-500-latin.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  font-weight: 500;
+  src: url("fonts/zilla-500-latin-ext.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  font-weight: 700;
+  src: url("fonts/zilla-700-latin.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215,
+    U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Zilla Slab";
+  font-weight: 700;
+  src: url("fonts/zilla-700-latin-ext.woff2") format("woff2");
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  --paper: #f4e8cc;
+  --paper-light: #fbf4e2;
+  --ink: #33200f;
+  --ink-soft: #6b4a2c;
+  --rust: #a8461f;
+  --rust-dark: #7e3214;
+  --gold: #c99a3e;
+  --wood: #6b3f22;
+  --wood-dark: #4a2a16;
+  --display: "Rye", "Rockwell", Georgia, serif;
+  --slab: "Zilla Slab", "Rockwell", Georgia, serif;
+  --body: Georgia, "Iowan Old Style", "Palatino Linotype", "Noto Serif", serif;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  background:
+    repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.06) 0 2px, transparent 2px 120px),
+    linear-gradient(#5a3520, #3a2213);
+}
+
+body {
+  margin: 0 auto;
+  max-width: 1120px;
+  min-height: 100vh;
+  color: var(--ink);
+  font: 18px/1.6 var(--body);
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.22 0 0 0 0 0.1 0 0 0 0.09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+    radial-gradient(ellipse at 50% 12%, rgba(255, 251, 238, 0.7), transparent 60%),
+    radial-gradient(ellipse at 0% 100%, rgba(140, 90, 40, 0.2), transparent 55%),
+    var(--paper);
+  box-shadow: 0 0 80px rgba(0, 0, 0, 0.6);
+}
+
+main { padding: 0 34px 10px; }
+
+a { color: var(--rust); text-underline-offset: 3px; }
+a:hover { color: var(--rust-dark); }
+
+/* ---- horizon ------------------------------------------------------------------ */
+
+.horizon {
+  position: relative;
+  height: 230px;
+  overflow: hidden;
+  background: url("desert.svg") center bottom / cover no-repeat;
+}
+
+.horizon .lang {
+  position: absolute;
+  top: 14px;
+  right: 20px;
+  margin: 0;
+  font: 700 15px var(--slab);
+}
+.horizon .lang a {
+  color: #fff8e6;
+  padding: 4px 12px;
+  border: 1px solid rgba(255, 248, 230, 0.7);
+  border-radius: 20px;
+  text-decoration: none;
+  background: rgba(74, 42, 22, 0.35);
+}
+
+.tumbleweed {
+  position: absolute;
+  bottom: 22px;
+  left: -90px;
+  width: 64px;
+  height: 64px;
+  animation: roll 16s linear infinite;
+}
+@keyframes roll {
+  0% { transform: translateX(0) rotate(0deg); }
+  8% { transform: translateX(110px) translateY(-14px) rotate(120deg); }
+  14% { transform: translateX(190px) rotate(220deg); }
+  100% { transform: translateX(1350px) rotate(1440deg); }
+}
+
+/* ---- the town sign -------------------------------------------------------------- */
+
+header {
+  position: relative;
+  margin: -64px auto 0;
+  max-width: 780px;
+  padding: 22px 30px 20px;
+  text-align: center;
+  color: #fbeed3;
+  background:
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.08) 0 2px, transparent 2px 9px),
+    linear-gradient(#7a4a29, var(--wood));
+  border: 3px solid var(--wood-dark);
+  border-radius: 6px;
+  box-shadow: 0 10px 0 -4px var(--wood-dark), 0 18px 30px rgba(0, 0, 0, 0.35);
+}
+header::before, header::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #e9d3a3, #6b5434);
+}
+header::before { left: 12px; }
+header::after { right: 12px; }
+
+.wanted {
+  margin: 0;
+  font: 700 14px var(--slab);
+  letter-spacing: 0.55em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+h1 {
+  margin: 4px 0 4px;
+  font: 400 clamp(36px, 7.4vw, 70px) / 1.05 var(--display);
+  letter-spacing: 0.02em;
+  text-shadow: 0 3px 0 var(--wood-dark);
+}
+
+.tagline {
+  margin: 0;
+  font: 500 19px var(--slab);
+  font-style: italic;
+  color: #f3dcae;
+}
+
+.signpost {
+  display: flex;
+  justify-content: center;
+  gap: 26px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  font: 700 14px var(--slab);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #e7c98d;
+}
+
+/* ---- headings and sections ------------------------------------------------------- */
+
+h2 {
+  margin: 58px 0 18px;
+  font: 400 30px / 1.15 var(--display);
+  text-align: center;
+  color: var(--ink);
+}
+h2::after {
+  content: "";
+  display: block;
+  width: 220px;
+  height: 14px;
+  margin: 10px auto 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 14'%3E%3Cpath d='M0 7h86M134 7h86' stroke='%236b4a2c' stroke-width='1.5'/%3E%3Cpath d='M110 1l4 6-4 6-4-6z M96 7a3 3 0 1 0 0.1 0M124 7a3 3 0 1 0 0.1 0' fill='%23c99a3e'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.lead {
+  max-width: 720px;
+  margin: 0 auto 8px;
+  text-align: center;
+  font-size: 19px;
+  color: var(--ink-soft);
+}
+
+/* ---- the newest map ------------------------------------------------------------- */
+
+.hero { margin: 46px 0 0; text-align: center; }
+
+.hero a.picture {
+  position: relative;
+  display: block;
+  padding: 12px;
+  background: var(--paper-light);
+  border: 1px solid rgba(107, 74, 44, 0.5);
+  box-shadow: 0 14px 30px rgba(51, 32, 15, 0.35);
+  transform: rotate(-0.6deg);
+  transition: transform 0.3s ease;
+}
+.hero a.picture:hover { transform: rotate(0deg) scale(1.005); }
+.hero a.picture::before, .hero a.picture::after {
+  content: "";
+  position: absolute;
+  top: -12px;
+  width: 110px;
+  height: 28px;
+  background: rgba(233, 214, 160, 0.85);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+}
+.hero a.picture::before { left: 40px; transform: rotate(-4deg); }
+.hero a.picture::after { right: 40px; transform: rotate(5deg); }
+
+.hero img { display: block; width: 100%; height: auto; background: #fff; }
+
+.button, .small-button {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 14px 34px 12px;
+  border: 3px solid var(--rust-dark);
+  border-radius: 4px;
+  background: var(--rust);
+  color: #fff6e2;
+  font: 700 20px var(--slab);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: inset 0 0 0 2px rgba(255, 246, 226, 0.35), 0 5px 0 var(--rust-dark),
+    0 10px 18px rgba(0, 0, 0, 0.25);
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.button:hover, .small-button:hover {
+  color: #fff6e2;
+  transform: translateY(2px);
+  box-shadow: inset 0 0 0 2px rgba(255, 246, 226, 0.35), 0 3px 0 var(--rust-dark),
+    0 6px 12px rgba(0, 0, 0, 0.25);
+}
+.small-button {
+  margin-top: 10px;
+  padding: 6px 16px 5px;
+  font-size: 15px;
+  border-width: 2px;
+}
+
+.fine { font-size: 15px; color: var(--ink-soft); margin: 14px 0 0; }
+
+/* ---- notices on the board -------------------------------------------------------- */
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  position: relative;
+  padding: 26px 24px 22px;
+  background: var(--paper-light);
+  border: 1px solid rgba(107, 74, 44, 0.35);
+  box-shadow: 0 8px 18px rgba(51, 32, 15, 0.18);
+  transform: rotate(-0.7deg);
+}
+.card:nth-child(2n) { transform: rotate(0.6deg); }
+.card:nth-child(3n) { transform: rotate(-0.3deg); }
+.card::before {
+  content: "";
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  margin-left: -6px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #f0c98a, var(--rust-dark));
+  box-shadow: 0 2px 2px rgba(0, 0, 0, 0.3);
+}
+.card h3 {
+  margin: 4px 0 8px;
+  font: 700 21px / 1.25 var(--slab);
+  color: var(--rust-dark);
+}
+.card p { margin: 0; }
+
+.card.notice {
+  background:
+    linear-gradient(rgba(251, 244, 226, 0.92), rgba(251, 244, 226, 0.92)),
+    repeating-linear-gradient(45deg, #e9d6a4 0 10px, #f1e2bb 10px 20px);
+}
+.card .stamp {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 1px 10px;
+  border: 2px solid var(--rust);
+  border-radius: 3px;
+  color: var(--rust);
+  font: 700 12px var(--slab);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transform: rotate(-3deg);
+}
+
+/* ---- the railway timeline -------------------------------------------------------- */
+
+ol.timeline {
+  position: relative;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 46px;
+}
+ol.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 12px;
+  width: 22px;
+  background:
+    linear-gradient(90deg, transparent 3px, #5e5148 3px 6px, transparent 6px 16px, #5e5148 16px 19px, transparent 19px),
+    repeating-linear-gradient(0deg, transparent 0 10px, #7a5634 10px 15px);
+}
+
+.version {
+  position: relative;
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 24px;
+  align-items: start;
+  margin: 0 0 22px;
+  padding: 18px;
+  background: var(--paper-light);
+  border: 1px solid rgba(107, 74, 44, 0.3);
+  box-shadow: 0 6px 14px rgba(51, 32, 15, 0.14);
+}
+.version::before {
+  content: "";
+  position: absolute;
+  top: 26px;
+  left: -45px;
+  width: 20px;
+  height: 20px;
+  border: 4px solid var(--wood-dark);
+  border-radius: 50%;
+  background: var(--gold);
+}
+.version .thumb img { width: 100%; height: auto; border: 1px solid var(--ink-soft); background: #fff; }
+.version h3 { margin: 0; font: 400 24px var(--display); }
+.version p { margin: 4px 0; }
+.version .date { font: 500 15px var(--slab); color: var(--ink-soft); letter-spacing: 0.05em; }
+.version .technique { font-style: italic; }
+
+.say { text-align: center; font-size: 19px; }
+
+/* ---- footer plank ---------------------------------------------------------------- */
+
+footer {
+  margin-top: 56px;
+  padding: 26px 34px 30px;
+  color: #ecd8b0;
+  font-size: 15px;
+  text-align: center;
+  background:
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.08) 0 2px, transparent 2px 9px),
+    linear-gradient(#6b3f22, #4a2a16);
+  border-top: 4px solid var(--wood-dark);
+}
+footer p { margin: 5px 0; }
+footer a { color: #f3c97a; }
+footer .brand { font: 400 22px var(--display); color: #fbeed3; margin-bottom: 8px; }
+
+/* ---- print page ------------------------------------------------------------------ */
+
+.checklist {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 22px 30px 22px 48px;
+  background: var(--paper-light);
+  border: 1px solid rgba(107, 74, 44, 0.35);
+  box-shadow: 0 8px 18px rgba(51, 32, 15, 0.16);
+}
+.checklist li { margin: 8px 0; }
+.checklist li::marker { color: var(--rust); }
+
+header + .columns, header + main { margin-top: 30px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tumbleweed { animation: none; left: 70%; }
+  .hero a.picture, .button, .small-button { transition: none; }
+}
+
+@media (max-width: 680px) {
+  main { padding: 0 16px 10px; }
+  body { font-size: 17px; }
+  .horizon { height: 170px; }
+  header { margin: -40px 12px 0; padding: 18px 18px 16px; }
+  .signpost { flex-direction: column; gap: 2px; }
+  .version { grid-template-columns: 1fr; }
+  .card, .card:nth-child(2n), .card:nth-child(3n) { transform: none; }
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="A tumbleweed wearing a cowboy hat">
+  <title>Tumbleweed with a hat</title>
+  <!-- The tumbleweed: loose loops of dry twigs. -->
+  <g fill="none" stroke="#8A5A32" stroke-width="2.2" stroke-linecap="round">
+    <ellipse cx="60" cy="76" rx="34" ry="30"/>
+    <ellipse cx="60" cy="76" rx="30" ry="22" transform="rotate(35 60 76)"/>
+    <ellipse cx="60" cy="76" rx="28" ry="18" transform="rotate(-40 60 76)"/>
+    <ellipse cx="60" cy="76" rx="22" ry="27" transform="rotate(70 60 76)"/>
+    <path d="M30 70 C45 60 70 95 92 78 M34 92 C50 70 72 70 88 60 M44 50 C52 80 66 88 70 106"/>
+  </g>
+  <g fill="none" stroke="#B58450" stroke-width="1.4" stroke-linecap="round">
+    <path d="M38 82 C50 74 64 92 84 86 M46 62 C58 70 72 56 82 70 M52 98 C56 84 74 84 80 96"/>
+  </g>
+  <!-- The hat. -->
+  <path d="M42 44 C44 26 50 22 60 25 C70 22 76 26 78 44 Z" fill="#5B3418"/>
+  <path d="M44 38 C54 41 66 41 76 38 L77 43 C66 46 54 46 43 43 Z" fill="#C9A15D"/>
+  <path d="M22 44 C34 52 86 52 98 44 C92 54 28 54 22 44 Z" fill="#4A2A12"/>
+</svg>

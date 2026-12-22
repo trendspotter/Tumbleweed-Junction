@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- New versions of the map, newest first. Add an item with every release (the
+     publish script checks that the version is here). -->
+<rss version="2.0">
+  <channel>
+    <title>Tumbleweed Junction</title>
+    <link>https://trendspotter.github.io/Tumbleweed-Junction/</link>
+    <description>A town that never was – mapped as if it were. New versions of the map.</description>
+    <language>en</language>
+    <item>
+      <title>Tumbleweed Junction 0.1 – The town is founded</title>
+      <link>https://trendspotter.github.io/Tumbleweed-Junction/versions/0.1/tumbleweed-junction-0.1.pdf</link>
+      <guid isPermaLink="false">tumbleweed-junction-0.1</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Main street, the railway, a lake that never dries, a spaceport in the desert and a ravine deep enough to lose a stagecoach in. New technique: terrain shading with contour lines.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,9 @@
+Fonts of this web site (served from here, no requests to other sites):
+
+Rye – Copyright (c) 2011 Nicole Fally (Sorkin Type Co).
+Zilla Slab – Copyright 2017 The Mozilla Foundation, Typotheque.
+
+Both are licensed under the SIL Open Font License, Version 1.1:
+https://openfontlicense.org/open-font-license-official-text/
+
+The files are the Latin and Latin Extended subsets as distributed by Google Fonts.
