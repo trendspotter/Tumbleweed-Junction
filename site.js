@@ -7,8 +7,8 @@
   var lang = root.lang === "cs" ? "cs" : "en";
   var base = root.getAttribute("data-base") || "";
   var words = {
-    en: { download: "Download the map", version: "version", technique: "New technique" },
-    cs: { download: "Stáhnout mapu", version: "verze", technique: "Nová technika" },
+    en: { download: "Download the map", version: "version", technique: "New technique", data: "OSM data" },
+    cs: { download: "Stáhnout mapu", version: "verze", technique: "Nová technika", data: "Data OSM" },
   }[lang];
 
   function folder(v) {
@@ -16,6 +16,10 @@
   }
   function pdf(v) {
     return folder(v) + "tumbleweed-junction-" + v.version + ".pdf";
+  }
+  // The OpenStreetMap data of a version (shared from version 0.2 on).
+  function data(v) {
+    return folder(v) + "tumbleweed-junction-" + v.version + ".osm.pbf";
   }
   function el(tag, cls, text) {
     var e = document.createElement(tag);
@@ -35,6 +39,13 @@
     if (button) {
       button.href = pdf(latest);
       button.textContent = words.download + " · PDF · " + words.version + " " + latest.version;
+    }
+    var dataLine = document.getElementById("data-download");
+    var dataLink = document.getElementById("data-link");
+    if (latest.data && dataLine && dataLink) {
+      dataLink.href = data(latest);
+      dataLink.setAttribute("download", "");
+      dataLine.hidden = false;
     }
   }
 
@@ -61,6 +72,13 @@
       var get = el("a", "small-button", "PDF " + v.version);
       get.href = pdf(v);
       text.appendChild(get);
+      if (v.data) {
+        var osm = el("a", "small-button", words.data + " " + v.version);
+        osm.href = data(v);
+        osm.setAttribute("download", "");
+        text.appendChild(document.createTextNode(" "));
+        text.appendChild(osm);
+      }
       item.appendChild(text);
       list.appendChild(item);
     });

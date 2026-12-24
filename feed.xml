@@ -8,6 +8,13 @@
     <description>A town that never was – mapped as if it were. New versions of the map.</description>
     <language>en</language>
     <item>
+      <title>Tumbleweed Junction 0.2 – Fore! and a slice of cherry pie</title>
+      <link>https://trendspotter.github.io/Tumbleweed-Junction/versions/0.2/tumbleweed-junction-0.2.pdf</link>
+      <guid isPermaLink="false">tumbleweed-junction-0.2</guid>
+      <pubDate>Thu, 24 Dec 2026 12:00:00 GMT</pubDate>
+      <description>The golf course grew five real holes with bunkers and a cart path, the freeway became a divided interstate, traffic lights went up at the big crossroads, and out by the interchange a drive-in started serving cherry pie. Somewhere in the desert lies the first golden nugget. The OpenStreetMap data of the town can now be downloaded too. New technique: graticule labels in the language of the map.</description>
+    </item>
+    <item>
       <title>Tumbleweed Junction 0.1 – The town is founded</title>
       <link>https://trendspotter.github.io/Tumbleweed-Junction/versions/0.1/tumbleweed-junction-0.1.pdf</link>
       <guid isPermaLink="false">tumbleweed-junction-0.1</guid>
